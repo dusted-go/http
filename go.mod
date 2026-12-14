@@ -1,3 +1,4 @@
+// Deprecated: This module is no longer maintained. Use github.com/dustedcodes/go-pkg/http instead.
 module github.com/dusted-go/http/v3
 
 go 1.19
