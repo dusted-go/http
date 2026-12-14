@@ -17,9 +17,3 @@
 | `github.com/dusted-go/http/v6/rss` | `github.com/dustedcodes/go-pkg/http/rss` |
 | `github.com/dusted-go/http/v6/sitemap` | `github.com/dustedcodes/go-pkg/http/sitemap` |
 | `github.com/dusted-go/http/v6/webfile` | `github.com/dustedcodes/go-pkg/http/webfile` |
-
-# HTTP
-
-HTTP related Go packages for the use in personal projects.
-
-Quite frankly there's nothing really interesting to see here :)
